@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bilibili Feed Cleaner 隐私权政策</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --line: #d9e0ea;
+        --text: #1f2937;
+        --muted: #5b6472;
+        --accent: #0f6fff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(15, 111, 255, 0.08), transparent 24%),
+          linear-gradient(180deg, #f9fbff 0%, var(--bg) 100%);
+      }
+
+      main {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 20px 40px;
+      }
+
+      article {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 20px 50px rgba(31, 41, 55, 0.06);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 20px;
+      }
+
+      p, li {
+        color: var(--text);
+      }
+
+      .meta {
+        color: var(--muted);
+        margin-bottom: 20px;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: #f3f6fb;
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>隐私权政策</h1>
+        <p class="meta">适用于 Chrome 扩展程序 <strong>Bilibili Feed Cleaner</strong><br>生效日期：2026-04-25</p>
+
+        <h2>1. 扩展用途</h2>
+        <p>本扩展仅用于帮助用户清理 Bilibili 首页内容。当前功能包括隐藏首页左侧大轮播、隐藏特定推荐区块，以及保存用户的显示偏好与过滤设置。</p>
+        <p>本扩展仅在以下页面运行：<code>https://www.bilibili.com/</code></p>
+
+        <h2>2. 我们收集哪些信息</h2>
+        <p>本扩展不会收集、上传、出售或共享用户的个人身份信息。</p>
+        <p>本扩展仅会在用户本地或 Chrome 提供的扩展存储中保存以下设置数据：</p>
+        <ul>
+          <li>是否隐藏首页左侧大轮播</li>
+          <li>是否隐藏特定推荐区块</li>
+          <li>用户在选项页中自行填写的过滤规则</li>
+        </ul>
+        <p>这些数据仅用于实现扩展设置保存功能，不用于识别用户身份。</p>
+
+        <h2>3. 我们如何使用这些信息</h2>
+        <ul>
+          <li>在用户打开 Bilibili 首页时应用用户选择的页面清理规则</li>
+          <li>在浏览器关闭、重启或页面刷新后保留用户偏好</li>
+          <li>在扩展选项页中显示和更新用户当前设置</li>
+        </ul>
+
+        <h2>4. 页面访问与处理方式</h2>
+        <p>本扩展会在 <code>https://www.bilibili.com/</code> 首页读取当前页面的 DOM 结构，以识别并隐藏用户不想看到的页面模块。</p>
+        <p>本扩展不会：</p>
+        <ul>
+          <li>读取其他网站的数据</li>
+          <li>采集用户账号、密码、支付信息或通信内容</li>
+          <li>将页面内容发送到开发者服务器或任何第三方服务器</li>
+          <li>跟踪用户浏览历史</li>
+        </ul>
+
+        <h2>5. 数据共享</h2>
+        <p>本扩展不会向任何第三方出售、出租、共享或传输用户数据。</p>
+        <p>本扩展不使用外部分析服务、不接入广告 SDK，也不将用户设置同步到开发者自有服务器。</p>
+
+        <h2>6. 数据存储与保留</h2>
+        <p>本扩展的设置数据保存在 Chrome 扩展存储中，用于保留用户偏好。</p>
+        <p>只要用户未主动清除扩展数据或卸载扩展，这些设置可能继续保留。用户可以通过以下方式删除相关数据：</p>
+        <ul>
+          <li>在扩展选项页中清空规则或关闭相关功能</li>
+          <li>在 Chrome 扩展管理页面中移除本扩展</li>
+          <li>清除浏览器中的扩展相关数据</li>
+        </ul>
+
+        <h2>7. 远程代码</h2>
+        <p>本扩展不加载或执行远程代码。本扩展的所有可执行代码均包含在扩展安装包中，不通过外部脚本、远程模块或远程 Wasm 执行代码。</p>
+
+        <h2>8. 安全性</h2>
+        <p>本扩展不建立开发者服务器，也不向外发送用户数据，因此不存在开发者侧的数据存储、备份或二次处理。</p>
+
+        <h2>9. 未成年人</h2>
+        <p>本扩展并非面向儿童单独设计，也不会主动收集未成年人的个人信息。</p>
+
+        <h2>10. 政策更新</h2>
+        <p>如果本扩展的功能、权限或数据处理方式发生变化，本隐私权政策将相应更新。更新后的版本将以新的生效日期标明。</p>
+
+        <h2>11. 联系方式</h2>
+        <p>如果您对本隐私权政策有任何问题，可以通过扩展发布页或开发者提供的联系方式与开发者联系。</p>
+      </article>
+    </main>
+  </body>
+</html>
